@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="banner.png" alt="Arch OS Starship Theme: the prompt at home, and over SSH in a git repository">
+<p><img src="banner.png" alt="Arch OS Starship Theme: the prompt at home, and over SSH in a git repository"></p>
 
 <p>A clean <b>Nord</b> prompt that shows only what matters right now.</p>
 
-**[➜ Arch OS](https://github.com/murkl/arch-os)** · **[➜ Starship](https://starship.rs)**
-
 <p>
+  <a href="https://github.com/murkl/arch-os"><img src="https://img.shields.io/static/v1?label=made%20for&message=Arch%20OS&color=5e81ac&style=flat-square" alt="Made for Arch OS"></a>
+  <a href="https://starship.rs"><img src="https://img.shields.io/static/v1?label=theme%20for&message=Starship&color=5e81ac&style=flat-square" alt="Theme for Starship"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/github/license/murkl/starship-theme-arch-os?style=flat-square&color=5e81ac" alt="License"></a>
 </p>
 
@@ -36,4 +36,5 @@ Set **FiraCode Nerd Font** as the terminal font, [set up your shell](https://sta
 curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml
 ```
 
-**Note:** _This overwrites an existing `~/.config/starship.toml`. Back it up first to keep it._
+> [!CAUTION]
+> This overwrites an existing `~/.config/starship.toml`. Back it up first to keep it.
