@@ -7,7 +7,7 @@
 <p>
   <a href="https://github.com/murkl/arch-os"><img src="https://img.shields.io/static/v1?label=made%20for&message=Arch%20OS&color=5e81ac&style=flat-square" alt="Made for Arch OS"></a>
   <a href="https://starship.rs"><img src="https://img.shields.io/static/v1?label=theme%20for&message=Starship&color=5e81ac&style=flat-square" alt="Theme for Starship"></a>
-  <a href="../LICENSE"><img src="https://img.shields.io/github/license/murkl/starship-theme-arch-os?style=flat-square&color=5e81ac" alt="License"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT-5e81ac?style=flat-square" alt="License"></a>
 </p>
 
 </div>
@@ -27,14 +27,18 @@ Each part appears only when it applies:
 ## Installation
 
 ```sh
-sudo pacman -S starship ttf-firacode-nerd
+sudo pacman -S starship ttf-firacode-nerd   # install Starship and FiraCode Nerd Font
 ```
 
-Set **FiraCode Nerd Font** as the terminal font, [set up your shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship), then fetch the theme. The same command updates it later:
+Set **FiraCode Nerd Font** as the terminal font, **[➜ set up the shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship)** for Starship, then fetch the theme:
 
 ```sh
-curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml
+curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml   # fetch or update the theme
 ```
 
 > [!CAUTION]
 > This overwrites an existing `~/.config/starship.toml`. Back it up first to keep it.
+
+<br>
+
+<p align="center"><sub>Copyright © Moritz Schaal. Licensed under <a href="../LICENSE">MIT</a>. The Arch Linux logo is a trademark of Arch Linux, used under its <a href="https://terms.archlinux.org/docs/trademark-policy/">trademark policy</a>.</sub></p>
