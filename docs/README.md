@@ -26,14 +26,16 @@ Each part appears only when it applies:
 
 ## Installation
 
+Install Starship and FiraCode Nerd Font:
+
 ```sh
-sudo pacman -S starship ttf-firacode-nerd   # install Starship and FiraCode Nerd Font
+sudo pacman -S starship ttf-firacode-nerd
 ```
 
-Set **FiraCode Nerd Font** as the terminal font, **[➜ set up the shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship)** for Starship, then fetch the theme:
+Set **FiraCode Nerd Font** as the terminal font, **[➜ set up the shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship)** for Starship, then fetch the theme. The same command updates it:
 
 ```sh
-curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml   # fetch or update the theme
+curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml
 ```
 
 > [!CAUTION]
