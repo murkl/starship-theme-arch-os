@@ -32,14 +32,14 @@ Install Starship and FiraCode Nerd Font:
 sudo pacman -S starship ttf-firacode-nerd
 ```
 
-Set **FiraCode Nerd Font** as the terminal font, **[➜ set up the shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship)** for Starship, then fetch the theme. The same command updates it:
+Set **FiraCode Nerd Font** as the terminal font, **[➜ set up the shell](https://starship.rs/guide/#step-2-set-up-your-shell-to-use-starship)** for Starship, then fetch or update the theme:
 
 ```sh
 curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/murkl/starship-theme-arch-os/main/starship.toml
 ```
 
 > [!CAUTION]
-> This overwrites an existing `~/.config/starship.toml`. Back it up first to keep it.
+> This overwrites an existing `~/.config/starship.toml`. Back it up first.
 
 <br>
 
