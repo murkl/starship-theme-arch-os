@@ -43,4 +43,4 @@ curl --proto '=https' -fsSL --create-dirs -o ~/.config/starship.toml https://raw
 
 <br>
 
-<p align="center"><sub>Copyright © Moritz Schaal. Licensed under <a href="../LICENSE">MIT</a>. The Arch Linux logo is a trademark of Arch Linux, used under its <a href="https://terms.archlinux.org/docs/trademark-policy/">trademark policy</a>.</sub></p>
+<p align="center"><sub>Copyright © <a href="https://moritz-schaal.de">Moritz Schaal</a>. Licensed under <a href="../LICENSE">MIT</a>. The Arch Linux logo is a trademark of Arch Linux, used under its <a href="https://terms.archlinux.org/docs/trademark-policy/">trademark policy</a>.</sub></p>
