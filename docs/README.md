@@ -2,7 +2,7 @@
 
 <p><img src="banner.png" alt="Arch OS Starship Theme: the prompt at home, and over SSH in a git repository"></p>
 
-<p>A clean <b>Nord</b> prompt that shows only what matters right now.</p>
+<p>A clean prompt that shows only what matters right now, in the colors of the terminal.</p>
 
 <p>
   <a href="https://github.com/murkl/arch-os"><img src="https://img.shields.io/static/v1?label=made%20for&message=Arch%20OS&color=5e81ac&style=flat-square" alt="Made for Arch OS"></a>
