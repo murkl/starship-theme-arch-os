@@ -6,37 +6,29 @@
 
 format = """
 $os\
-[](fg:color_bg bg:color_fg)\
+[](inverted)\
 $directory\
-[](fg:color_fg bg:color_green)\
+[](bg:green)\
 $git_branch\
 $git_status\
 $package\
 $docker_context\
-[](fg:color_green bg:color_yellow)\
+[](fg:green bg:yellow)\
 $shell\
 $shlvl\
-[](fg:color_yellow bg:color_red)\
+[](fg:yellow bg:red)\
 $username\
-[](fg:color_red bg:color_blue)\
+[](fg:red bg:blue)\
 $hostname\
 $localip\
-[](fg:color_blue)\
+[](fg:blue)\
 $line_break\
 $character"""
 right_format = '$cmd_duration'
 add_newline = false
-palette = 'arch_os'
 
-# Nord: https://www.nordtheme.com
-[palettes.arch_os]
-color_fg = '#d8dee9'
-color_bg = '#2e3440'
-color_blue = '#81a1c1'
-color_red = '#bf616a'
-color_yellow = '#ebcb8b'
-color_green = '#a3be8c'
-color_purple = '#b48ead'
+# Color names, so the terminal palette decides. Text on a block is inverted to
+# the terminal background, which every palette makes its colors readable on.
 
 # One space between an icon and its text: each such icon ends within 1.35 cells
 # of FiraCode Nerd Font, the font arch-os sets for GNOME.
@@ -44,22 +36,21 @@ color_purple = '#b48ead'
 [os]
 disabled = false
 symbols = { Arch = ' ', Unknown = ' ' }
-style = 'fg:color_fg bg:color_bg'
-format = '[  $symbol ]($style)'
+format = '  $symbol '
 
 [hostname]
 ssh_symbol = ' '
-style = 'fg:color_bg bg:color_blue'
+style = 'fg:blue inverted'
 format = '[ $ssh_symbol󱡶 $hostname ]($style)'
 
 [localip]
 disabled = false
-style = 'fg:color_bg bg:color_blue'
+style = 'fg:blue inverted'
 format = '[ 󰩟 $localipv4 ]($style)'
 
 [username]
-style_user = 'fg:color_bg bg:color_red'
-style_root = 'fg:color_bg bg:color_red'
+style_user = 'fg:red inverted'
+style_root = 'fg:red inverted'
 format = '[ 󰀄 $user ]($style)'
 
 [shell]
@@ -68,52 +59,51 @@ zsh_indicator = ''
 bash_indicator = '  bash '
 fish_indicator = '  fish '
 unknown_indicator = '  shell '
-style = 'fg:color_bg bg:color_yellow'
+style = 'fg:yellow inverted'
 format = '[$indicator]($style)'
 
 [shlvl]
 disabled = false
 symbol = ''
-style = 'fg:color_bg bg:color_yellow'
+style = 'fg:yellow inverted'
 format = '[ $symbol $shlvl ]($style)'
 
 [git_branch]
 symbol = '󰘬'
-style = 'fg:color_bg bg:color_green'
+style = 'fg:green inverted'
 format = '[ $symbol $branch ]($style)'
 
 [git_status]
-style = 'bold fg:color_bg bg:color_green'
+style = 'fg:green inverted'
 format = '([$all_status$ahead_behind ]($style))'
 
 [package]
 symbol = '󰏗'
-style = 'fg:color_bg bg:color_green'
+style = 'fg:green inverted'
 format = '[ $symbol $version ]($style)'
 
 [docker_context]
 symbol = '󰡨'
-style = 'fg:color_bg bg:color_green'
+style = 'fg:green inverted'
 format = '[ $symbol $context ]($style)'
 
 [directory]
 truncation_length = 5
 truncation_symbol = '../'
 read_only = '󰌾 '
-read_only_style = 'fg:color_red bg:color_fg'
-style = 'bold fg:color_bg bg:color_fg'
+read_only_style = 'bg:red inverted'
+style = 'bold inverted'
 format = '[ 󰉋 ]($style)[$read_only]($read_only_style)[$path ]($style)'
 
 [character]
 format = '$symbol'
-success_symbol = '[  :  ](bold fg:color_fg)'
-error_symbol = '[  :  ](bold fg:color_red)'
-vimcmd_symbol = '[    ](bold fg:color_fg)'
-vimcmd_replace_one_symbol = '[    ](bold fg:color_purple)'
-vimcmd_replace_symbol = '[    ](bold fg:color_purple)'
-vimcmd_visual_symbol = '[    ](bold fg:color_yellow)'
+success_symbol = '[  :  ](bold)'
+error_symbol = '[  :  ](bold fg:red)'
+vimcmd_symbol = '[    ](bold)'
+vimcmd_replace_one_symbol = '[    ](bold fg:purple)'
+vimcmd_replace_symbol = '[    ](bold fg:purple)'
+vimcmd_visual_symbol = '[    ](bold fg:yellow)'
 
 [cmd_duration]
 min_time = 500
-style = 'fg:color_fg'
-format = '[ ◄ $duration ]($style)'
+format = ' ◄ $duration '
