@@ -28,7 +28,7 @@ right_format = '$cmd_duration'
 add_newline = false
 
 # Color names, so the terminal palette decides. Text on a block is inverted to
-# the terminal background, which every palette makes its colors readable on.
+# the terminal background.
 
 # One space between an icon and its text: each such icon ends within 1.35 cells
 # of FiraCode Nerd Font, the font arch-os sets for GNOME.
